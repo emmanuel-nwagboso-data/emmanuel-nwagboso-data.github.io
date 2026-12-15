@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emmanuel Nwagboso | Data Analyst Portfolio</title>
+<!--
+HOW TO EDIT (no coding needed)
+1. Open this file in Chrome on a computer and click "Edit page".
+2. Click any text and type. Click any picture to upload your own.
+3. Use "Add project" for more projects.
+4. Click "Save index.html". Upload that new file to GitHub.
+On your live site, add #edit to the end of the address to show the Edit button.
+-->
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+<style>
+:root{--a:#5e81ac;--d:#3f5f87;--ink:#24303f;--line:#dfe6ee;--soft:#f3f6fa}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:18px/1.6 'Source Sans 3',system-ui,sans-serif;color:var(--ink);background:#fff}
+h1,h2,h3{font-family:'Source Serif 4',Georgia,serif;line-height:1.2}
+h1{font-size:clamp(2.6rem,6vw,4.4rem)}h2{font-size:2.2rem;margin-bottom:24px}h3{font-size:1.7rem}
+a{color:var(--d)}
+nav{position:fixed;inset:0 auto 0 0;width:220px;background:var(--soft);padding:36px 24px;display:flex;flex-direction:column;gap:10px}
+nav strong{font:700 1.6rem 'Source Serif 4',serif;margin-bottom:16px}
+nav a{text-decoration:none}
+main{margin-left:220px;padding:0 6vw;max-width:1500px}
+section{padding:64px 0;border-bottom:1px solid var(--line)}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.job{font-size:1.4rem;color:var(--d);margin:12px 0 20px}
+.pic{position:relative;display:block;background:var(--soft) center/cover;border:2px dashed #b8c7da;overflow:hidden}
+.pic img{width:100%;height:100%;object-fit:cover;display:block}
+.pic img:not([src]){display:none}
+.pic span{position:absolute;inset:0;display:grid;place-items:center;color:var(--d);text-align:center;padding:16px}
+.pic img[src]+span{display:none}
+.head{width:100%;max-width:520px;aspect-ratio:1;border-radius:50%;justify-self:center}
+.project{margin-bottom:72px}
+.project .pic{width:100%;aspect-ratio:16/10;border-radius:10px;margin-bottom:20px}
+.project .pic img{object-fit:contain}
+.btn,button{font:600 1rem 'Source Sans 3',sans-serif;background:var(--a);color:#fff;border:0;border-radius:6px;padding:10px 20px;cursor:pointer;text-decoration:none;display:inline-block;margin-top:14px}
+ul{padding-left:20px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:32px}
+footer{padding:32px 0 110px}
+.tool,input{display:none}
+body.editing .tool{display:inline-block}
+body.editing input[type=url]{display:block;width:100%;padding:8px;margin-top:8px;font:inherit}
+body.editing [contenteditable]{outline:1px dashed var(--a);outline-offset:3px}
+body.editing .pic{cursor:pointer}
+.del{background:#a33}
+#cv:not([href]){display:none}
+#bar{position:fixed;right:16px;bottom:16px;display:flex;gap:8px;z-index:5}
+#bar[hidden]{display:none}
+@media(max-width:900px){
+nav{position:static;width:auto;flex-direction:row;flex-wrap:wrap;padding:16px 20px;gap:16px}
+nav strong{width:100%;margin:0}
+main{margin:0;padding:0 20px}
+.hero{grid-template-columns:1fr}
+.head{order:-1}
+}
+
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 0;border-bottom:3px solid var(--a)}
+header b{font:700 1.5rem 'Source Serif 4',serif}
+.icons{display:flex;gap:18px;font-size:1.4rem}
+nav .icons{margin-top:auto}
+nav .icons a{color:var(--a)}
+#list{display:flex;flex-wrap:wrap;gap:32px}
+.project{flex:1 1 30%;margin:0 0 24px;min-width:min(100%,300px)}
+.head{max-width:560px}
+@media(max-width:900px){nav .icons{margin:0}.project{flex-basis:100%}}
+#list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.project{min-width:0}
+.project h3{font-size:1.35rem}
+@media(max-width:1200px){#list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){#list{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<!-- LEFT SIDEBAR: change your name and title in the text between the tags.
+     The icons update themselves when you add your email and LinkedIn in Edit mode. -->
+<nav>
+  <strong data-e data-name>Emmanuel Nwagboso</strong>
+  <span data-e>Data Analyst</span>
+  <a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+  <div class="icons"><a class="li" href="#contact" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a><a class="ml" href="#contact" aria-label="Email"><i class="fa-solid fa-envelope"></i></a></div>
+</nav>
+<main>
+<header><b>Portfolio</b><div class="icons"><a class="li" href="#contact" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a><a class="ml" href="#contact" aria-label="Email"><i class="fa-solid fa-envelope"></i></a></div></header>
+
+<section id="about">
+  <div class="hero">
+    <div>
+      <!-- YOUR NAME, TITLE AND BIO: type over the text below -->
+      <h1 data-e data-name>Emmanuel Nwagboso</h1>
+      <p class="job" data-e>Data Analyst skilled in Excel, SQL and Power BI</p>
+      <p data-e>I am a data analyst with internship experience at RIT, Excelerate and Planted. I work with Excel, SQL, Power BI and Python, and I pay close attention to detail. I am open to data analyst roles, freelance work and consulting.</p>
+      <a class="btn" href="#projects">See my projects</a>
+    </div>
+    <!-- PROFILE PHOTO: click the circle in Edit mode, OR put profile.jpg in the
+         images folder and change <img alt="My photo"> to <img src="images/profile.jpg" alt="My photo"> -->
+    <div class="pic head"><img alt="My photo"><span>Your photo</span></div>
+  </div>
+  <!-- BACKGROUND: one <li> line is one bullet. Add or delete lines as you like. -->
+  <div class="cols" style="margin-top:48px">
+    <div><h3>Experience</h3><ul data-e><li>Data analysis internship, RIT</li><li>Data analysis internship, Excelerate</li><li>Data analysis internship, Planted</li></ul></div>
+    <div><h3>Skills and tools</h3><ul data-e><li>Excel</li><li>SQL and MySQL</li><li>Power BI</li><li>Python</li></ul></div>
+    <div><h3>Leadership</h3><ul data-e><li>Head of Senior Analysts, Student Finance Club</li></ul></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <!-- TO ADD A PROJECT: click "+ Add project" in Edit mode, OR copy everything from
+       <article class="project"> to </article> and paste it directly underneath.
+       Cards sit three to a row on wide screens, two on smaller ones and one on phones. -->
+  <div id="list">
+    <article class="project">
+      <!-- PROJECT IMAGE: click the box in Edit mode, OR use <img src="images/project1.png" alt="Project screenshot"> -->
+      <div class="pic"><img alt="Project screenshot"><span>Project screenshot</span></div>
+      <!-- PROJECT TITLE -->
+      <h3 data-e>Food Retail Sales Analysis</h3>
+      <!-- PROJECT DESCRIPTION -->
+      <p data-e>A sales analysis of a grocery chain dataset, taken from MySQL through to a Power BI report.</p>
+      <p data-e>Tools: MySQL, Power BI</p>
+      <!-- PROJECT LINK: replace # below with your link, or paste it in Edit mode -->
+      <a class="btn view" href="#">View project</a>
+      <input type="url" placeholder="Paste the project link here">
+      <button class="tool del">Delete project</button>
+    </article>
+  </div>
+  <button class="tool" id="add">+ Add project</button>
+</section>
+
+<!-- CONTACT: replace the email and check the location. Paste LinkedIn in Edit mode,
+     or replace the # in the LinkedIn line with your profile address. -->
+<section id="contact">
+  <h2>Contact</h2>
+  <p><i class="fa-solid fa-envelope"></i> <span id="mail" data-e>your@email.com</span></p>
+  <p><i class="fa-solid fa-location-dot"></i> <span data-e>Ibadan, Nigeria</span></p>
+  <p><i class="fa-brands fa-linkedin"></i> <a class="view" id="linkedin" href="#">LinkedIn</a></p><input type="url" placeholder="Paste your LinkedIn profile link">
+  <a class="btn" id="cv" download="CV.pdf">Download my CV</a>
+  <button class="tool" id="cvbtn">Upload CV (PDF)</button>
+</section>
+<footer>© <span id="year"></span> <span data-e data-name>Emmanuel Nwagboso</span></footer>
+</main>
+<div id="bar" hidden>
+  <button id="edit">Edit page</button>
+  <button class="tool" id="save">Save index.html</button>
+</div>
+<input type="file" id="img" accept="image/*">
+<input type="file" id="pdf" accept="application/pdf">
+
+<script>
+const $=s=>document.querySelector(s), $$=s=>document.querySelectorAll(s);
+const blank=$('.project').cloneNode(true);
+let editing=false, dirty=false, target;
+$('#year').textContent=new Date().getFullYear();
+const local=!/^https?:$/.test(location.protocol)||/claude|localhost/.test(location.hostname);
+$('#bar').hidden=!(local||location.hash==='#edit');
+function setEdit(on){
+  editing=on;
+  document.body.classList.toggle('editing',on);
+  $$('[data-e]').forEach(e=>on?e.setAttribute('contenteditable','true'):e.removeAttribute('contenteditable'));
+  $('#edit').textContent=on?'Preview':'Edit page';
+}
+$('#edit').onclick=()=>setEdit(!editing);
+$('#add').onclick=()=>{$('#list').append(blank.cloneNode(true));
+  const p=$('#list').lastElementChild;
+  p.querySelector('img').removeAttribute('src');
+  p.querySelectorAll('h3,p').forEach((e,i)=>e.textContent=['New project title','Describe the project','Tools used'][i]);
+  p.querySelector('.view').setAttribute('href','#');
+  p.querySelector('input').removeAttribute('value');
+  setEdit(true);p.scrollIntoView();dirty=true;};
+document.addEventListener('click',e=>{
+  if(!editing)return;
+  const pic=e.target.closest('.pic'), del=e.target.closest('.del');
+  if(pic){target=pic.querySelector('img');$('#img').click();}
+  if(del){
+    if(del.dataset.sure){del.closest('.project').remove();dirty=true;}
+    else{del.dataset.sure=1;del.textContent='Click again to delete';
+      setTimeout(()=>{delete del.dataset.sure;del.textContent='Delete project'},3000);}
+  }
+  if(e.target.closest('.view,#cv'))e.preventDefault();
+});
+document.addEventListener('input',e=>{
+  dirty=true;
+  const t=e.target;
+  if(t.type==='url'){
+    t.setAttribute('value',t.value);
+    const a=t.previousElementSibling.matches('a')?t.previousElementSibling:t.previousElementSibling.querySelector('a');
+    a.setAttribute('href',t.value||'#');
+  }
+  if(t.hasAttribute('data-name'))$$('[data-name]').forEach(n=>{if(n!==t)n.textContent=t.textContent});
+});
+document.addEventListener('paste',e=>{
+  if(!e.target.isContentEditable)return;
+  e.preventDefault();
+  document.execCommand('insertText',false,e.clipboardData.getData('text/plain'));
+});
+$('#img').onchange=e=>{
+  const f=e.target.files[0];if(!f)return;
+  const im=new Image();
+  im.onload=()=>{
+    const k=Math.min(1,1800/im.width), c=document.createElement('canvas');
+    c.width=im.width*k;c.height=im.height*k;
+    c.getContext('2d').drawImage(im,0,0,c.width,c.height);
+    target.src=c.toDataURL('image/webp',.9);dirty=true;
+    URL.revokeObjectURL(im.src);
+  };
+  im.src=URL.createObjectURL(f);e.target.value='';
+};
+$('#cvbtn').onclick=()=>$('#pdf').click();
+$('#pdf').onchange=e=>{
+  const f=e.target.files[0];if(!f)return;
+  const r=new FileReader();
+  r.onload=()=>{$('#cv').href=r.result;$('#cvbtn').textContent='CV added ✓';dirty=true;};
+  r.readAsDataURL(f);
+};
+$('#save').onclick=()=>{
+  setEdit(false);
+  document.title=$('h1').textContent.trim()+' | Data Analyst Portfolio';
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob(['<!DOCTYPE html>\n'+document.documentElement.outerHTML],{type:'text/html'}));
+  a.download='index.html';a.click();dirty=false;
+};
+addEventListener('beforeunload',e=>{if(dirty)e.preventDefault()});
+// Keeps the icon links in the header and sidebar matching your contact details
+document.addEventListener('input',()=>{
+  const mail=$('#mail').textContent.trim();
+  $$('.ml').forEach(a=>a.setAttribute('href',mail.includes('@')&&mail!=='your@email.com'?'mailto:'+mail:'#contact'));
+  const li=$('#linkedin').getAttribute('href');
+  $$('.li').forEach(a=>a.setAttribute('href',li==='#'?'#contact':li));
+});
+</script>
+</body>
+</html>
